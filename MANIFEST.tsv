@@ -1,0 +1,7 @@
+# Hugging Face dataset Dahoas/full-hh-rlhf, revision 75f72c304cfde536c03d1ecb0b63e564424338da, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2265	-	not-copied	-	https://huggingface.co/datasets/Dahoas/full-hh-rlhf/resolve/75f72c304cfde536c03d1ecb0b63e564424338da/.gitattributes
+README.md	478	dbc3ce311828dce4c91eab68d377ea2b4e9c60c811c9af30bc9ecb05299e6e61	size+hf-git-blob-sha1-verified	full-hh-rlhf	https://huggingface.co/datasets/Dahoas/full-hh-rlhf/resolve/75f72c304cfde536c03d1ecb0b63e564424338da/README.md
+data/test-00000-of-00001-ec71e9262143a91c.parquet	13642039	903da5d09608e9dd4eeeba1e34164bd2110f2c9f2bdff4f1f55a05783b6a24b2	size+hf-lfs-sha256-verified	full-hh-rlhf	https://huggingface.co/datasets/Dahoas/full-hh-rlhf/resolve/75f72c304cfde536c03d1ecb0b63e564424338da/data/test-00000-of-00001-ec71e9262143a91c.parquet
+data/train-00000-of-00001-8349d0765e6718df.parquet	122508703	fd464e8ef54c2c4937904265c3a3e7638abb34481af8237754a781dadb6188b7	size+hf-lfs-sha256-verified	full-hh-rlhf	https://huggingface.co/datasets/Dahoas/full-hh-rlhf/resolve/75f72c304cfde536c03d1ecb0b63e564424338da/data/train-00000-of-00001-8349d0765e6718df.parquet
+dataset_infos.json	930	c0d8033fa0569d2d2f781f33fa33568d9b8bf6a1b413ce7609e5bd824b73d522	size+hf-git-blob-sha1-verified	full-hh-rlhf	https://huggingface.co/datasets/Dahoas/full-hh-rlhf/resolve/75f72c304cfde536c03d1ecb0b63e564424338da/dataset_infos.json
